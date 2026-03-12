@@ -1,6 +1,10 @@
-# 🗳️ GitHub Comment Reactions Analyzer
+# 🗳️ mobilityDCAT-AP Voting
+
+**Custom repository from template for mobilityDCAT-AP voting**
 
 A static web app that analyzes GitHub comment reactions and detects voting conflicts. Paste a GitHub comment link, and it will fetch all reactions, map each user to their assigned entity (country, company, team, etc.), and alert on conflicts.
+
+This is a custom implementation based on the GitHub Comment Reactions Analyzer template, tailored for mobilityDCAT-AP voting processes.
 
 No backend required — uses the public GitHub API and runs entirely in the browser.
 
